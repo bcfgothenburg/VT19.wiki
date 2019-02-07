@@ -2,5 +2,5 @@
 
   * SC00003: [Proteomics](https://github.com/bcfgothenburg/VT19/wiki/Proteomics)
   * SC00027: [Bionformatics in Genomics](https://github.com/bcfgothenburg/VT19/wiki/Bioinformatics-in-Genomics)
-  * Seminar Serie: [R programming fundamentals](https://github.com/bcfgothenburg/VT19/wiki/R-programming-fundamentals)
+  * Seminar Series: [R programming fundamentals](https://github.com/bcfgothenburg/VT19/wiki/R-programming-fundamentals)
  
