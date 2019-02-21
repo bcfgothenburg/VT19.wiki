@@ -94,7 +94,7 @@ Använd sedan ``Tools – In Silico PCR`` och klistra in både forward (left) oc
 ### Home: https://github.com/bcfgothenburg/VT19/wiki
 ***
 
-_Revised by Katarina Truvé, 2019_
+_Modified by Katarina Truvé, 2019._ 
 _Developed by Tore Samuelsson_
 
 
