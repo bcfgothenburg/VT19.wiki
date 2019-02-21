@@ -3,7 +3,7 @@
 
 Some exercises for the course:
 
-  * [Genome Browsers](https://github.com/bcfgothenburg/VT19/wiki/Genome-Browsers-I:-NCBI) 
+  * [Genome Browsers](https://github.com/bcfgothenburg/VT19/wiki/Genome-Browsers) 
   * [Examining HIV genes and proteins](https://github.com/bcfgothenburg/VT19/wiki/Examining-HIV-genes-and-proteins) 
   * [Alignment visualization](https://github.com/bcfgothenburg/VT19/wiki/Alignments) 
   * [Disease causing mutation in hypermethioninemia](https://github.com/bcfgothenburg/VT19/wiki/Exome-I:-Introduction) 
