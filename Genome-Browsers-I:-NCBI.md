@@ -1,4 +1,4 @@
-_Course: VT18 Bioinformatics in Genomics (SC00027)_
+_Course: VT19 Bioinformatics in Genomics (SC00027)_
 <hr>
 
 **The aim of these exercises is to introduce you to the frequently used NCBI system for accessing molecular biology information.**
