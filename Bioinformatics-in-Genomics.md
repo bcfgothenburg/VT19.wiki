@@ -5,7 +5,7 @@ Some exercises for the course:
 
   * [Genome Browsers](https://github.com/bcfgothenburg/VT19/wiki/Genome-Browsers) 
   * [Examining HIV genes and proteins](https://github.com/bcfgothenburg/VT19/wiki/Examining-HIV-genes-and-proteins) 
-  * [Alignment visualization](https://github.com/bcfgothenburg/VT19/wiki/Alignments) 
+  * [Alignment visualization with IGV](https://github.com/bcfgothenburg/VT19/wiki/Alignment-visualization-with-IGV) 
   * [Disease causing mutation in hypermethioninemia](https://github.com/bcfgothenburg/VT19/wiki/Exome-I:-Introduction) 
   * [Gene expression in visceral leishmaniasis](https://github.com/bcfgothenburg/VT19/wiki/RNAseq-I:-Introduction) 
   * [Functional analysis in visceral leishmaniasis](https://github.com/bcfgothenburg/VT19/wiki/Function-I:-GO-and-Pathways) 
