@@ -150,4 +150,4 @@ Now inspect the ``Diseases & Functions`` tab.
 ### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT19/wiki/Bioinformatics-in-Genomics)
 ***
 
-_Created by Katarina Truvé and Marcela Dávila, 2018_
+Developed by Katarina Truvé and Marcela Dávila, 2018_
