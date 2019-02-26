@@ -4,7 +4,7 @@ _Course: VT19 Bioinformatics in Genomics (SC00027)_
 This section includes exercises to introduce you to a simple workflow to analyze gene expression data as measured by RNAseq, including:
 
 
-* [Data](https://github.com/bcfgothenburg/VT19/wiki/RNAseq-I:-Introduction)
+* [Data](https://github.com/bcfgothenburg/VT19/wiki/BSseq-I:-Introduction)
 * [QC and data processing](https://github.com/bcfgothenburg/VT19/wiki/RNAseq-II:-QC-and-data-preprocessing) from QC to gene quantification
 * [Differential expression analysis](https://github.com/bcfgothenburg/VT19/wiki/RNAseq-III:-Differential-expression-analysis) using DESeq2
 
