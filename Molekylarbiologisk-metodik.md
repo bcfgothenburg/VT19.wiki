@@ -1,6 +1,8 @@
 _BMA043 Molekylärbiologisk metodik_
 
 ***
+[Lecture](https://github.com/bcfgothenburg/VT19/blob/master/BMA_2019.pdf)
+***
 
 ## Laboration Bioinformatik 
 
