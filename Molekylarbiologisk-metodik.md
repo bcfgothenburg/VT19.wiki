@@ -93,7 +93,7 @@ Använd sedan ``Tools – In Silico PCR`` och klistra in både forward (left) oc
 > Q20. Visa resultat för läraren när du är nöjd
 
 ***
-### Home: https://github.com/bcfgothenburg/VT19/wiki
+### [Home](https://github.com/bcfgothenburg/VT19/wiki)
 ***
 
 _Modified by Katarina Truvé, 2019._ 
