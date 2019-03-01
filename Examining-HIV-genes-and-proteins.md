@@ -123,6 +123,28 @@ Examine closely the alignment. You should be able to identify two amino acid pos
 
 >Q9. What are these positions and what are the amino acid changes?
 
+##  HIV-1 RT functional domains
+
+Now let's identify the functional domains of the RT isolates, from which we just identified mutations that may give antibiotic resistance.
+
+Go to [Pfam](https://pfam.xfam.org/), a database that has a collection of protein families, each represented by multiple sequence alignments and hidden Markov models (HMMs). Analyze the ``sensitive strain`` for Pfam matches, running the tools with default parameters.
+
+>Q10. Which domains did you find? Which is the largest domain and what is its role?
+
+Open the ``RVT_thumb domain``. Go to the ``Alignments`` section and under ``Format an alignment``, select ``View`` and then ``Generate``.  The MSA displayed contains the sequences used to generate the HMM profile for this domain. 
+
+>Q11. What organisms were included for this purpose?
+
+>Q12. Just by eye, can you identify any conserved region? If you do, which sequence would it be?
+
+Go back an click on ``HMM logo``.
+
+>Q13. What is the most conserved aminoacid? Was this aminoacid in the sequence you suggested above?
+
+Now let’s look at the species distribution of ``RNase_H`` and ``RVT_connect``.
+
+>Q14. Are they distributed among the same species? Why?
+
 ## HIV-1 RT structure
 
 [This](https://www.youtube.com/watch?v=RO8MP3wMvqg) is an animation describing in a simple manner the life cycle of the HIV virus and explains how the virus may be battled through inhibition of critical mechanisms. And [this](https://www.youtube.com/watch?v=h7V1eVwxV_c) other video explains in more detail the mechanism of action for the Reverse Transcriptase (RT) inhibitors in HIV treatment.
@@ -239,7 +261,7 @@ See how all these key elements are situated close to each other, coordinating th
 
 In a previous exercise, you aligned RT sequences from AZT resistant strains using ClustalO. You identified two residues that are mutated in all three AZT resistant isolates. Highlight these positions in the structure.
 
->Q10. How could these mutations interfere in the treatment of HIV?
+>Q15. How could these mutations interfere in the treatment of HIV?
 
 
 ***
@@ -247,4 +269,5 @@ In a previous exercise, you aligned RT sequences from AZT resistant strains usin
 ***
 
 _Developed by Tore Samuelsson and Marcela Dávila, 2010._
-_Modified by Marcela Dávila, 2017_
+_Modified by Marcela Dávila, 2017._
+_Modified by Marcela Dávila, 2019._
