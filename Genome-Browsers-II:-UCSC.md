@@ -116,7 +116,7 @@ chr22 20100500 20100600
 In the resulting page all your custom tracks will be displayed. In this case, only the one we have created is shown. Click on ``go to genome browser`` to see you data. You should now see a new track with lines corresponding to the regions listed above in red.
 
 *Q14. In this case what is the name of the gene overlapping with your custom tracks?*
-Play around and change the settings if you like
+
 
 
 ***
