@@ -1,4 +1,4 @@
-_Course: VT18 Bioinformatics in Genomics (SC00027)_
+_Course: VT19 Bioinformatics in Genomics (SC00027)_
 <hr>
 
 This section includes exercises to introduce you to the most frequently used system for accessing molecular biology information:
