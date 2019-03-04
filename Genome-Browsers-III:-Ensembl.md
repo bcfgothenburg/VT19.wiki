@@ -21,7 +21,7 @@ Answer the following questions:
 
 Click on the link for the transcript ID in question.
 
->Q4. What is the location? (chromosome? bps? and strand?) Was it the same in UCSC?
+>Q4. What is the location? (chromosome? bps? and strand?)
 
 >Q5. How many residues do the translated proteins have?
 
@@ -37,7 +37,7 @@ Click on the ``Gene`` tab at the top of the page then on ``Sequence`` to the lef
 
 Now choose the transcript ``F9-001``, click on it and then ``Exons`` to the left. Scroll down and check how the sequence has now been annotated for instance known variants. 
 
->Q8. There is one frameshift mutation in exon 2, can you find its genomic position?
+>Q8. How many known stopgain variants can you find in exon 2?
 
 Then click on ``Protein`` to the left. Scroll down.
 
@@ -52,8 +52,8 @@ Go to [BioMart](http://www.ensembl.org/biomart)
 
 First, let's identify the human coding genes that are related to coagulation. Select the following:
 
- * Database : Ensembl Genes 91
- * Dataset : Homo sapiens genes (GRCh38.p10)
+ * Database : Ensembl Genes 95
+ * Dataset : Human genes
  
 On your left click on ``Filters``. Select only protein coding genes: ``Gene -> Gene type -> protein_coding``.
 And then under ``Gene Ontology`` select ``GO Term Name`` and type ``coagulation``, this will restrict
@@ -69,12 +69,10 @@ Click on ``Count``  at the top of the page.
 By clicking on the results you will see the list of genes, and we can corroborate that they are involved in coagulation
 by reading the GO term definition.
 
-Now, let's extract the sheep ortologues of these genes. Click on ``Filters`` and then on  ``MULTI SPECIES COMPARISONS -> Homologue filters -> Orthologues Sheep Genes``.
- 
-Click on ``Attributes -> Homologs -> Orthologues -> Sheep Orthologues``
-and select ``Gene ID, Chromosome, Start, End and Orthology confidence``. Count and Get the results.
+Now, let's extract the sheep ortologues of these genes. Click on filters MULTI SPECIES COMPARISONS -> Homologue filters -> Orthologues Sheep Genes. Click on ``Attributes -> Homologs -> Orthologues -> Sheep Orthologues``
+Click Attributes -> Homologues and select Sheep gene name, Chromosome, Start, End and Orthology confidence. Count and Get the results.
 
->Q11. How many genes did you find that were orthologues?, Why do you get duplicated gene-names in the list?
+>Q11. How many genes did you find that were orthologues?
 
 ***
 ### Previous: [Genome Browsers II: UCSC](https://github.com/bcfgothenburg/VT19/wiki/Genome-Browsers-II:-UCSC)
