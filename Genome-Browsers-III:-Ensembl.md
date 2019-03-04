@@ -69,8 +69,7 @@ Click on ``Count``  at the top of the page.
 By clicking on the results you will see the list of genes, and we can corroborate that they are involved in coagulation
 by reading the GO term definition.
 
-Now, let's extract the sheep ortologues of these genes. Click on filters MULTI SPECIES COMPARISONS -> Homologue filters -> Orthologues Sheep Genes. Click on ``Attributes -> Homologs -> Orthologues -> Sheep Orthologues``
-Click Attributes -> Homologues and select Sheep gene name, Chromosome, Start, End and Orthology confidence. Count and Get the results.
+Now, let's extract the sheep ortologues of these genes. Click on ``filters MULTI SPECIES COMPARISONS -> Homologue filters -> Orthologues Sheep Genes.`` Then click ``Attributes -> Homologues -> ORTHOLOGUES`` and select ``Sheep gene name, Chromosome, Start, End and Orthology confidence.`` Count and Get the results.
 
 >Q11. How many genes did you find that were orthologues?
 
