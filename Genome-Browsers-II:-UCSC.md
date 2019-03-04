@@ -25,26 +25,26 @@ Click the box “default tracks”. Then check how you can configure the page ac
 Click on ``refresh`` 
 
 The first thing you should notice is that there are 2 F9 records both for RefSeq and UCSC genes.
->Q1. Why is that? What is the difference?*
+>Q1. Why is that? What is the difference?
 
 If we look at the conservation track.
->Q2. What are the most conserved regions? What can you predict for regions that are strongly conserved across different organisms?*
+>Q2. What are the most conserved regions? What can you predict for regions that are strongly conserved across different organisms?
 
->Q3. Can you see any putative transcription factor binding site annotations from ENCODE?*
+>Q3. Can you see any putative transcription factor binding site annotations from ENCODE?
 
 You can click on the tracks to get more detailed information.
 
 As you may remember OMIM provides us with variants that are involved in disease. Zoom in on the second exon.
 
->Q4. How many variants are annotated to be involved in disease in the second exon?*
+>Q4. How many variants are annotated to be involved in disease in the second exon?
 
 Zoom in on the smallest exon.
 
->Q5. What is the amino acid sequence of this exon?*
+>Q5. What is the amino acid sequence of this exon?
 
 A nice feature of this browser is that we can inspect the genomic environment. Zoom out to see other genes in the screen (you may zoom out 100x).
 
->Q6. What human gene is located "to the right" of Factor IX, and what strand is it on (plus or minus)? Is it the same strand as F9?*
+>Q6. What human gene is located "to the right" of Factor IX, and what strand is it on (plus or minus)? Is it the same strand as F9?
 
 You can also use the browser to identify a specific sequence.
 Below is a primer pair designed to amplify one exon from a human gene; 
@@ -54,17 +54,17 @@ Below is a primer pair designed to amplify one exon from a human gene;
 
 Try BLAT and In-Silico PCR under Tools in UCSC to find the location of the sequence. (Still use the Human assembly hg19) and answer the following questions:
 
->Q7. For both primers what is the start and end position in bps? (BLAT)*
+>Q7. For both primers what is the start and end position in bps? (BLAT)
 
->Q8. Are the primers unique? and what strand do they bind? (BLAT)*
+>Q8. Are the primers unique? and what strand do they bind? (BLAT)
 
->Q9. What is the number of the exon that is supposed to be amplified? (In-Silico PCR, click on link to get to browser)*
+>Q9. What is the number of the exon that is supposed to be amplified? (In-Silico PCR, click on link to get to browser)
 
->Q10. How many exons does the gene in question have?*
+>Q10. How many exons does the gene in question have?
 
->Q11. What is the name of the gene?*
+>Q11. What is the name of the gene?
 
->Q12. On what chromosome is the gene situated?*
+>Q12. On what chromosome is the gene situated?
 
 
 The Table Browser
@@ -96,7 +96,7 @@ This will select genes only on the positive strand from the chrX and that has an
  
 Finally set the output format as ``sequence``. Click on ``summary/statistics``. Here you can see how many records matched your criteria. 
 
->Q13. How many sequence items are you counting?*
+>Q13. How many sequence items are you counting?
 
 You can now download the data by clicking get output, for further studies/processing. But we will skip this.
 
@@ -115,7 +115,7 @@ chr22 20100500 20100600
 
 In the resulting page all your custom tracks will be displayed. In this case, only the one we have created is shown. Click on ``go to genome browser`` to see you data. You should now see a new track with lines corresponding to the regions listed above in red.
 
->Q14. In this case what is the name of the gene overlapping with your custom tracks?*
+>Q14. In this case what is the name of the gene overlapping with your custom tracks?
 
 
 
