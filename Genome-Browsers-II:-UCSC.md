@@ -11,7 +11,7 @@ Here we will examine the blood coagulation Factor IX, which is associated with t
 The UCSC Genome Browser
 -----------------------
 
-Go to the `UCSC`_ Genome browser.  At the top of the page you see several links, choose ``Genome Browser``. Then make sure to set the genome assembly you want to use. Under Genomes choose Human hg19.
+Go to the `UCSC` Genome browser.  At the top of the page you see several links, choose ``Genome Browser``. Then make sure to set the genome assembly you want to use. Under Genomes choose Human hg19.
 Type ``Factor IX`` in the search box. You will get a list of matching sequences. Follow the link  ``F9 (u004fas.1)``.
 
 Click the box “default tracks”. Then check how you can configure the page according to your interest, scroll down and for now chose to set the following tracks:
@@ -24,7 +24,7 @@ Click the box “default tracks”. Then check how you can configure the page ac
 
 Click on ``refresh`` 
 
-The first thing you should notice is that there are 2 F9 records both for RefSeq and UCSC gnees.
+The first thing you should notice is that there are 2 F9 records both for RefSeq and UCSC genes.
 *Q1. Why is that? What is the difference?*
 
 If we look at the conservation track.
