@@ -109,8 +109,8 @@ If you have information obtained from your own experimental work you may upload 
 Go to the Genome Browser. Click on ``add custom tracks`` Make sure to select assembly hg19. Then paste the text below in the ``Paste URLs or data`` box and ``submit``::
 
 browser position chr22:20100000-20100900
-track name=coords description="Chromosome coordinates list" visibility=2, color=255,0,0,
-chr22 20100000 20100100
+track name=coords description="Chromosome coordinates list" visibility=2, color=255,0,0,  
+chr22 20100000 20100100  
 chr22 20100500 20100600
 
 In the resulting page all your custom tracks will be displayed. In this case, only the one we have created is shown. Click on ``go to genome browser`` to see you data. You should now see a new track with lines corresponding to the regions listed above in red.
