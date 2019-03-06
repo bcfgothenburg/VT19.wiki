@@ -201,7 +201,7 @@ Select: .A:1-324
 Name:   polymerase 
 ```
 
-Click on ``Save Selection``. Under ``Custom``, select ``polymerase`` and then:
+Click on ``Save Selection`` and then:
 
 ```
 Style -> Protein -> Ribbon
@@ -215,7 +215,7 @@ Select: .A:245-324
 Name:   thumb
 ```
 
-Click on ``Save Selection``:
+Click on ``Save Selection`` and then:
 
 ```
 Style -> Protein -> Ribbon
@@ -235,7 +235,7 @@ Select: .A:110,185,186
 Name:   aspartates
 ```
 
-Click on ``Save Selection``:
+Click on ``Save Selection`` and then:
 
 ```
 Style -> Protein -> Sphere
@@ -249,7 +249,7 @@ Select: .A:183
 Name:   tyrosine
 ```
 
-Click on ``Save Selection``:
+Click on ``Save Selection`` and then:
 
 ```Style -> Protein -> Sphere
 Color -> Unicolor -> Gray
