@@ -252,7 +252,7 @@ Name:   tyrosine
 Click on ``Save Selection`` and then:
 
 ```Style -> Protein -> Sphere
-Color -> Unicolor -> Gray
+Color -> Unicolor -> Grey
 ```
 
 See how all these key elements are situated close to each other, coordinating the elongation of the DNA-RNA complex.
