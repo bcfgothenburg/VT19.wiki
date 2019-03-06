@@ -151,7 +151,7 @@ Now let’s look at the species distribution of ``RNase_H`` and ``RVT_connect``.
 
 Now let's identify the key elements that are targeted to generate treatments for an HIV infection and understand how the HIV virus responds by creating resistance to these drugs.
 
-[1RTD](https://www.ncbi.nlm.nih.gov/Structure/pdb/1RTD) is an X-ray crystallography structure of HIV-1 RT in complex with DNA. Open the link, this will take you to the Structure database at NCBI.  In the ``Molecular Graphic`` window, you will find a link to launch the ``full-feature 3D viewer``. Follow the link, You will see how the whole structure is highlighted. Then select: 
+[1RTD](https://www.ncbi.nlm.nih.gov/Structure/pdb/1RTD) is an X-ray crystallography structure of HIV-1 RT in complex with DNA. Open the link, this will take you to the Structure database at NCBI.  In the ``Molecular Graphic`` window, you will find a link to launch the ``full-featured 3D viewer``. Follow the link, You will see how the whole structure is highlighted. Then select: 
 
 ```
 Style -> Surface Type -> Molecular Surface
