@@ -151,12 +151,10 @@ Now let’s look at the species distribution of ``RNase_H`` and ``RVT_connect``.
 
 Now let's identify the key elements that are targeted to generate treatments for an HIV infection and understand how the HIV virus responds by creating resistance to these drugs.
 
-[1RTD](https://www.ncbi.nlm.nih.gov/Structure/pdb/1RTD) is an X-ray crystallography structure of HIV-1 RT in complex with DNA. Open the link, this will take you to the Structure database at NCBI.  In the ``Molecular Graphic`` window, you will find a link to ``launch the full feature in iCn3D``, follow the link.
-
-Under ``Structure``, click on ``1RTD``. You will see how the whole structure is highlighted. Then select: 
+[1RTD](https://www.ncbi.nlm.nih.gov/Structure/pdb/1RTD) is an X-ray crystallography structure of HIV-1 RT in complex with DNA. Open the link, this will take you to the Structure database at NCBI.  In the ``Molecular Graphic`` window, you will find a link to ``launch the full feature in iCn3D``. follow the link, You will see how the whole structure is highlighted. Then select: 
 
 ```
-Surface -> Type -> Molecular Surface
+Style -> Surface Type -> Molecular Surface
 ```
 
 Look at the structure from different angles by dragging with the mouse. You will identify the following:
@@ -170,7 +168,7 @@ Look at the structure from different angles by dragging with the mouse. You will
 To identify other components, select 
 
 ```
-Surface -> Type -> Remove``. Then ``Style -> Proteins -> Hide
+Style -> Remove Surface``. Then ``Style -> Proteins -> Hide
 ```
 
 Now you can easily  see the DNA-RNA complex together with:
@@ -178,7 +176,7 @@ Now you can easily  see the DNA-RNA complex together with:
  * Four magnesium ions in green (1RTD_MG, 1RTD_MG2,1RTD_MG2 and 1RTD_MG4) that are needed to stabilize the structural conformation
  * A thyamine (T), that will be incorporated to the DNA by this machinery
 
-Let's put back chainA. Under ``Chain``, select ``1RTD_A`` and then:
+Let's put back chainA. Under ``Proteins``, select ``Protein 1RTD_A`` and then:
 
 ```
 Style -> Protein -> Ribbon
@@ -217,7 +215,7 @@ Select: .A:245-324
 Name:   thumb
 ```
 
-Click on ``Save Selection``. Under ``Custom``, select ``thumb`` and then:
+Click on ``Save Selection``:
 
 ```
 Style -> Protein -> Ribbon
@@ -237,7 +235,7 @@ Select: .A:110,185,186
 Name:   aspartates
 ```
 
-Click on ``Save Selection``. Under ``Custom``, select ``aspartates`` and then:
+Click on ``Save Selection``:
 
 ```
 Style -> Protein -> Sphere
@@ -251,7 +249,7 @@ Select: .A:183
 Name:   tyrosine
 ```
 
-Click on ``Save Selection``. Under ``Custom``, select ``tyrosine`` and then:
+Click on ``Save Selection``:
 
 ```Style -> Protein -> Sphere
 Color -> Unicolor -> Gray
