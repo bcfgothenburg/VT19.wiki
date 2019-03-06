@@ -168,7 +168,7 @@ Look at the structure from different angles by dragging with the mouse. You will
 To identify other components, select 
 
 ```
-Style -> Remove Surface``. Then ``Style -> Proteins -> Hide
+Style -> Remove Surface and then Style -> Proteins -> Hide
 ```
 
 Now you can easily  see the DNA-RNA complex together with:
