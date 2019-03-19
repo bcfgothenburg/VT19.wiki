@@ -59,7 +59,7 @@ The ``table.qzv`` file is a summary of how many sequences are associated with ea
 >Q. How many features do you end up with after ``Deblur``? And what does this mean?
 
 
- While the ``rep-seqs.qzv`` file has links to easily BLAST each sequence against the NCBI nt database. 
+The ``rep-seqs.qzv`` file has links to easily BLAST each sequence against the NCBI nt database. Have a look at this file and answer the following:
 
 >Q. What is the annotation of: 
 >
@@ -71,7 +71,7 @@ The ``table.qzv`` file is a summary of how many sequences are associated with ea
 
 ## Phylogenetic tree for diversity analyses (MAFFT, FastTree)
 
-Now, we will generate a rooted phylogenetic tree of our clusters. This will be used for the diversity metrics (alpha and beta diversity). In short we:
+Now, we will generate a rooted phylogenetic tree of our clusters. This will be used for the diversity metrics (alpha and beta). In short we:
 
 * make a multiple sequence alignment with [MAFFT](https://mafft.cbrc.jp/alignment/software/)
 * mask the highly variable regions
