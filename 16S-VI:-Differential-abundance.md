@@ -35,6 +35,8 @@ qiime composition ancom \
   --o-visualization OB_l6-ancom-Group.qzv
 
 ```
+Have a look at ``OB_l6-ancom-Group.qzv``
+
 >Q. Are there any taxonomies that differ in abundance across groups?
 
 ### Great! now you have a basic workflow to analyze 16S metagenomic data!
