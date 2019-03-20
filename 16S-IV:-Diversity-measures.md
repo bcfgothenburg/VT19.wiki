@@ -46,22 +46,30 @@ qiime diversity alpha-rarefaction \
   --m-metadata-file sample_data.tsv \
   --o-visualization alpha-rarefaction.qzv
 ```
-There are a lot of visualizations, so let's focus on the ``unweighted_unifrac_emperor.qzv`` file. Select different colors/shapes to visualize the Gender and Group. 
+There are a lot of visualizations, so let's focus on the ``unweighted_unifrac_emperor.qzv`` file. Select different colors/shapes to visualize the ``Gender`` and ``Group``. Use the tabs on the upper right corner.
 
 >Q. Do you see any obvious clustering?
 
->Q. Which categorical sample metadata columns are most strongly associated with the differences in microbial community richness? Are these differences statistically significant? Hint: Look at ``faith-pd-group-significance.qzv``
+Now have a look at ``faith-pd-group-significance.qzv``. Remember that this metric will give us information about the richness of the community.
 
->Q. Which categorical sample metadata columns are most strongly associated with the differences in microbial community evenness? Are these differences statistically significant? Hint: Look at ``evenness-group-significance.qzv
-``
+>Q. Is there any statistical difference in terms of the microbial community richness if you compare the ``Gender``? What about if you look at the ``Group`` comparison?
 
-Have a look at the ``alpha-rarefation.qzv`` file. Select the ``observer_otus`` Metric.
+Open ``evenness-group-significance.qzv``. 
+ 
+>Q. Are there any statistical differences in the microbial community evenness when you look at the ``Group``? What does this mean?
+
+Have a look at the ``alpha-rarefaction.qzv`` file. Select the ``observed_otus`` Metric.
 
 The ``top plot`` is an alpha rarefaction plot, and is primarily used to determine if the richness of the samples has been fully observed or sequenced. If the lines in the plot appear to “level out” (i.e., approach a slope of zero) at some sampling depth along the x-axis, that suggests that collecting additional sequences beyond that sampling depth would not be likely to result in the observation of additional features. If the lines in a plot don’t level out, this may be because the richness of the samples hasn’t been fully observed yet (because too few sequences were collected), or it could be an indicator that a lot of sequencing error remains in the data (which is being mistaken for novel diversity).
 
->Q. Do the samples had enough sequences, so that richness was fully observed?
+>Q. How many OTUs we would've identified at a sequence depth of 6K?
 
-The ``bottom plot`` illustrates the number of samples that remain in each group when the feature table is rarefied to each sampling depth. When grouping samples by metadata, it is therefore essential to look at the bottom plot to ensure that the data presented in the top plot is reliable.
+>Q. Do you think we would've gain something (identified more OTUs) by reaching a sequencing depth of 50M? 
+
+
+The ``bottom plot`` illustrates the number of samples that remained in each group when we set up a sampling depth of 29000 (see code above). This threshold is often the median value of the ``Sequence count`` from the ``table.qzv``.
+
+>Q. If we follow this recommendation, which value should be use as sampling depth? 
 
 ## Beta diversity
 
@@ -83,8 +91,9 @@ qiime diversity beta-group-significance \
   --o-visualization core-metrics-results/unweighted-unifrac-gender-significance.qzv 
 ```
 
+Inspect the ``unweighted-unifrac-group-significance.qzv`` and ``unweighted-unifrac-gender-significance.qzv`` files.
 
->Q. Are the associations between ``gender`` and differences in microbial composition statistically significant? How about ``group``? Hint: Inspect the ``unweighted-unifrac-group-significance.qzv`` and ``unweighted-unifrac-gender-significance.qzv`` files.
+>Q. Are the associations between ``Gender`` and differences in microbial composition statistically significant? How about ``Group``? 
 
 
 ***
