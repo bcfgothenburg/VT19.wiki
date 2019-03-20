@@ -27,7 +27,7 @@ The ``taxonomy.qzv`` file contains the taxonomy on each of our ASVs. Look for th
 
 Open ``taxa-bar-plots.qzv``
 
->Q. What do the different taxonomic levels refer to?
+>Q. What do the different ``Taxonomic levels`` refer to?
 
 Test the different sorting and taxonomic levels
 
