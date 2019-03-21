@@ -6,6 +6,6 @@
 * [Reading and writing text files](https://github.com/bcfgothenburg/HT19/wiki/R-Intro-VI:-Reading-and-writing-text-files) 
 
 ***
-### Home: [R programming fundamentals](https://github.com/bcfgothenburg/HT19/wiki/R-programming-fundamentals) 
+### Home: [R programming fundamentals](https://github.com/bcfgothenburg/VT19/wiki/R-programming-fundamentals) 
 ***
 _Developed by Maria Nethander_
