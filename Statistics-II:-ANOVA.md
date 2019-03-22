@@ -24,5 +24,5 @@ in the beginning, but a significance of supp in the 2-way anova**
 
 ***
 ### Prev: [Tests comparing two groups](https://github.com/bcfgothenburg/VT19/wiki/Statistics-I:-Tests-comparing-two-groups) 
-### Next: [ANOVA](https://github.com/bcfgothenburg/VT19/wiki/Statistics-III:-Contingency-tables) 
+### Next: [Contingency tables](https://github.com/bcfgothenburg/VT19/wiki/Statistics-III:-Contingency-tables) 
 ### Home: [R programming fundamentals](https://github.com/bcfgothenburg/VT19/wiki/R-programming-fundamentals) 
