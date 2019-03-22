@@ -35,5 +35,5 @@ assume equal variances before you perform your test.
 
 
 ***
-### Next: [ANOVA](https://github.com/bcfgothenburg/VT19/wiki/R-Intro-II:-Working-with-scripts) 
+### Next: [ANOVA](https://github.com/bcfgothenburg/VT19/wiki/Statistics-II:-ANOVA) 
 ### Home: [R programming fundamentals](https://github.com/bcfgothenburg/VT19/wiki/R-programming-fundamentals) 
