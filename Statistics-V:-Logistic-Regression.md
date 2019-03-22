@@ -3,7 +3,7 @@ In the previous part we had a continuous response variable. Here we will instead
 1. perform a Logistic regression with diabetes as dependent variable
 and glucose as independent variable. What do you set for the parameter `family`?
 
-2. Does glucose have a significant association to diabetes status
+2. Does glucose have a significant association to diabetes status?
 
 3. Now make a new logistic regression where you add mass and age to the previous model.
 
