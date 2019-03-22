@@ -21,6 +21,19 @@ see how the data is distributed.
 
 **Is it suitable to assume normal distribution when you analyze this
 dataset?**
+
+### Visualize Data
+
+4. Make a boxplot of the variable `len` in the dataframe my\_data
+
+### two sample test
+
+5. Based on the result of your previous check of normality choose to make
+either a t-test or a wilcoxon test. Make a test comparing the two
+supplements OJ and VC. If you chose a t-test, first check if you can
+assume equal variances before you perform your test.
+
+
 ***
 ### Next: [ANOVA](https://github.com/bcfgothenburg/VT19/wiki/R-Intro-II:-Working-with-scripts) 
 ### Home: [R programming fundamentals](https://github.com/bcfgothenburg/VT19/wiki/R-programming-fundamentals) 
