@@ -63,6 +63,13 @@ To be able to save the new data for future use, we need to give it column names 
     names(zdata)<-c("ID", paste("z_", names(data)[2:ncol(data)],sep=""))
     ```
 
+14. Use the function `write.table()` to print your standardized data to a file. The file should have column names, but not row names. Quotes around characters are not recommended. If you have Swedish setting on your laptop you can select to set the decimal character to be ",", otherwise you can leave it as default. The default column separator is space. If you want to have comma or tab you need to specify that.
+
+15. If you haven’t already done it, save your script for future use. Also check if you have enough comments that will help you understand the code later.
+
+## What did you get?
+16. At last, open your new data file in a spread sheet program (i.e. Excel) and check what you got. Does it look OK?
+
 
 ***
 ### Next: [Script 2](https://github.com/bcfgothenburg/VT19/wiki/R-Script-Writing-III:-Script-2)
