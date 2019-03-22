@@ -10,6 +10,6 @@ and glucose as independent variable. What do you set for the parameter `family`?
 4. Finally make a logistic regression with all variables as predictors. For this you write the formula as `diabetes ~ .` Which variables are significant?
 
 ***
-### Prev: [Tests comparing two groups](https://github.com/bcfgothenburg/VT19/wiki/Statistics-I:-Tests-comparing-two-groups) 
-### Next: [Contingency tables](https://github.com/bcfgothenburg/VT19/wiki/Statistics-III:-Contingency-tables) 
+### Prev: [Linear Regression](https://github.com/bcfgothenburg/VT19/wiki/Statistics-IV:-Linear-Regression) 
+### Next: [Survival](https://github.com/bcfgothenburg/VT19/wiki/Statistics-VI:-Survival)
 ### Home: [R programming fundamentals](https://github.com/bcfgothenburg/VT19/wiki/R-programming-fundamentals) 
