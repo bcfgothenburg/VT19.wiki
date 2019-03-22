@@ -12,4 +12,4 @@ and glucose as independent variable. What do you set for the parameter `family`?
 ***
 ### Prev: [Tests comparing two groups](https://github.com/bcfgothenburg/VT19/wiki/Statistics-I:-Tests-comparing-two-groups) 
 ### Next: [Contingency tables](https://github.com/bcfgothenburg/VT19/wiki/Statistics-III:-Contingency-tables) 
-### Home: [R programming fundamentals](https://github.com/bcfgothenburg/VT19/wiki/R-programming-fundam
+### Home: [R programming fundamentals](https://github.com/bcfgothenburg/VT19/wiki/R-programming-fundamentals) 
