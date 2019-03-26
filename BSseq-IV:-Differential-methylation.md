@@ -116,8 +116,8 @@ Now let's download the list as a table. Click on ``Reports -> Probe Group report
 ### Well done! now you have the general workflow to identify differentially methylated regions!
 
 ***
-### Previous: [BSseq III: Extraction and filtering](https://github.com/bcfgothenburg/VT17/wiki/BSseq-III:-Extraction-and-filtering)
-### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT17/wiki/Bioinformatics-in-Genomics)
+### Previous: [BSseq III: Extraction and filtering](https://github.com/bcfgothenburg/VT19/wiki/BSseq-III:-Extraction-and-filtering)
+### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT19/wiki/Bioinformatics-in-Genomics)
 ***
 
 _Developed by Marcela Dávila, 2017._
