@@ -2,7 +2,7 @@
 
 1. Create or select a folder/directory on your computer where you will do all work in this exercise. We will call this folder your _working directory_.
 
-2. Download the file *exampledata_forRScripWritingExercise.txt* from https://github.com/bcfgothenburg/VT19 and save it in your working directory.
+2. Download the file *[exampledata_forRScripWritingExercise.txt](https://raw.githubusercontent.com/bcfgothenburg/VT19/master/exampledata_forRScripWritingExercise.txt)* and save it in your working directory.
 
 3. Open a new R script in RStudio and save it into your working directory.
 
