@@ -290,11 +290,11 @@ heatdata2 <- as.matrix(set[,1:8])
 heatmap(heatdata2, Colv=NA, margins=c(10,5))
 ```
 
-You can save the plots by clicking on ``File -> Save as -> PDF``.
+You can save the plots by clicking on ``Export -> Save as Image``.
 
 ## Pathway analysis
 
 A pathway analysis of our statistically significant proteins would help us to identify relationships, mechanisms, functions and pathways of relevance. This could for instance be done in IPA.
 
-_Modified by Malin Östensson and Jari Martikainen, 2019._
+_Modified by Jari Martikainen and Peidi Liu, 2019._
 _Developed by Arvid Sondén and Marcela Dávila, 2016_
