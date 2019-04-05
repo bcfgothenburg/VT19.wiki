@@ -17,7 +17,7 @@ Save it as a tab delimited file (txt).
 
 Let's read the data into ``R`` so we can process it.
 
-Start ``R``. 
+Start ``RStudio``. 
 
 Select the directory where you have stored your data: ``Session -> Set working directory``  and point where you have your text file stored.
 
