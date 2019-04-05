@@ -19,7 +19,7 @@ Let's read the data into ``R`` so we can process it.
 
 Start ``R``. 
 
-Select the directory where you have stored your data: ``File -> Change dir``  and point where you have your text file stored.
+Select the directory where you have stored your data: ``Session -> Set working directory``  and point where you have your text file stored.
 
 The next command, will read the data into a variable that we can then manipulate and analyze.``header`` tells R that you have headers in your input data, ``sep`` indicates how the columns are identified, in our case with tabs; and ``dec`` indicates the character that is used as decimal point. Check which decimal point you have in your file and use ``dec="."`` if it's a dot, otherwise use:
 
