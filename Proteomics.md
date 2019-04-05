@@ -42,7 +42,7 @@ The  ``tail`` command will show you the last lines of your variables:
 tail(myData)
 ```
 	
-In some cases there would be columns and/or rows annotated as ``NA``. These are tricky columns/rows so let's remove them. For instance if you have ``695`` rows and ``10`` columns with data (excluding the header), use:
+In some cases there would be columns and/or rows annotated as ``NA``. These are tricky columns/rows so let's remove them. For instance if you have ``3182`` rows and ``9`` columns with data (excluding the header), use:
 	
 
 ```r
