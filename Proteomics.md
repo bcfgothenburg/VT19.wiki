@@ -46,7 +46,7 @@ In some cases there would be columns and/or rows annotated as ``NA``. These are 
 	
 
 ```r
-myData <- myData[1:695, 1:10]
+myData <- myData[1:3182, 1:9]
 ```
 
 Check the data with:
@@ -61,7 +61,7 @@ Now let's select data columns that have the protein expression:
 
 
 ```r
-expr <- myData[,3:10] 	
+expr <- myData[,2:9] 	
 head(expr)
 ```
 
