@@ -285,7 +285,7 @@ Now let's create another heatmap where we use only those peptides with a ``p-val
 	
 
 ```r
-set <- na.omit(res[res$fdr <= 0.05, 1:8])
+set <- res[res$fdr <= 0.05, 1:8]
 heatdata2 <- as.matrix(set[,1:8])
 heatmap(heatdata2, Colv=NA, margins=c(10,5))
 ```
