@@ -76,7 +76,7 @@ To get a nice and clear plot for a publication it might be necessary to adjust t
 
 11. You also want to give the axes a describing name or text. This can be done in multiple ways. One option is to add the arguments `xlab` and `ylab` together with the `cex.lab` argument in the plotting function (in this case the `boxplot` function). Another option is to add them later using the `title()` function. 
 
-      1. Use the `title()` function with the input `ylab = cm` and `cex.lab=1.5`.
+      1. Use the `title()` function with the input `ylab = "cm"` and `cex.lab=1.5`.
 
 
 
