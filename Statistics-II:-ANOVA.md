@@ -20,6 +20,8 @@ in the ANOVA. **Describe what you see when the interaction is added to the model
 doses. **Use these results to explain why you did not get a significant t-test
 in the beginning, but a significance of supp in the 2-way anova**
 
+7. Make a boxplot visualizing the variable `len` on the y axis, and both the variables `supp` and `dose` on the x-axis. To do this you need to write a formula in the `boxplot` function similat to the one used when you did the two-way anova.
+
 
 
 ***
