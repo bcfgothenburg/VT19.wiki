@@ -21,10 +21,10 @@ ovarian$rx <- factor(ovarian$rx,
 
 Similarly change:
 
-  - `resid.ds` (regression of tumors) \(1\rightarrow\) no and
-    \(2\rightarrow\) yes
-  - `ecog.ps` (patients´ performance) \(1\rightarrow\) good and
-    \(2\rightarrow\) bad
+  - `resid.ds` (regression of tumors) 1 -> no and
+    2 -> yes
+  - `ecog.ps` (patients´ performance) 1 -> good and
+    2 -> bad
 
 
 ***
