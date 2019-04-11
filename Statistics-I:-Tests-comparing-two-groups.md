@@ -6,7 +6,7 @@ growth) in 60 guinea pigs. Each animal received one of three dose levels
 of vitamin C (0.5, 1, and 2 mg/day) by one of two delivery methods,
 orange juice or ascorbic acid (a form of vitamin C and coded as VC).”
 
-1. Start by assigning the object `Toothgrowth` to a new variable called
+1. Start by assigning the object `ToothGrowth` to a new variable called
 `my_data`
 
 ### Examine the data
