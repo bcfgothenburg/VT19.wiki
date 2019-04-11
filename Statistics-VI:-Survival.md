@@ -61,5 +61,5 @@ ovarian$age_group<-factor(ifelse(ovarian$age>=50, "old", "young"),
 
 
 ***
-### Prev: [Tests comparing two groups](https://github.com/bcfgothenburg/VT19/wiki/Statistics-I:-Tests-comparing-two-groups) 
+### Prev: [Logistic Regression](https://github.com/bcfgothenburg/VT19/wiki/Statistics-V:-Logistic-Regression)  
 ### Home: [R programming fundamentals](https://github.com/bcfgothenburg/VT19/wiki/R-programming-fundamentals) 
