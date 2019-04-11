@@ -11,7 +11,7 @@ orange juice or ascorbic acid (a form of vitamin C and coded as VC).”
 
 ### Examine the data
 
-2. Start by making a histogram and a `qqplot` of the variable `length` to
+2. Start by making a histogram and a `qqplot` of the length variable `len` to
 see how the data is distributed.
 
 ### Check normality
