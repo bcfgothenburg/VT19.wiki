@@ -24,7 +24,7 @@ dataset?**
 
 ### Visualize Data
 
-4. Make a boxplot of the variable `len` in the dataframe my\_data
+4. Make a boxplot of the length variable `len` split into groups accrording to the supplement type `supp`
 
 ### two sample test
 
