@@ -1,5 +1,5 @@
-Here we will use the datset `survey`, this dataset contains some
-catogorical and some numeric variables.
+Here we will use the datset `survey` which is found in the package `MASS`, this dataset contains some
+categorical and some numeric variables.
 
 1. Now we will examine if there is any association between frequency of
 exercise (the column `Exer`) and gender (the column `Sex`). Investigate
