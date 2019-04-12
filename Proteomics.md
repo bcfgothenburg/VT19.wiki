@@ -25,7 +25,7 @@ The next command, will read the data into a variable that we can then manipulate
 
 
 ```r
-myData <- read.delim("Test_set.txt", header=TRUE, sep="\t", dec=",", na.string="")
+myData <- read.delim("Test_set.txt", header=TRUE, sep="\t", dec=",", na.strings="")
 ```
 
 The ``head`` command above will let you see the first columns of your variables, quite handy if you want to know what is stored in the different variables:
