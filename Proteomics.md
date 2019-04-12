@@ -79,7 +79,7 @@ expr <- na.omit(expr)
 We need to check that the data is normally distributed. Sometimes the data is skewed to the right. Check if the distribution skewed to the right
 
 ```r
-hist(unlist(expr),30)
+hist(unlist(expr),100)
 ```
 If the data is skewed to the right it is a good idea to log-transform to get closer to a normal distribution. The histogram below is an example of rightly skewed data:
 
