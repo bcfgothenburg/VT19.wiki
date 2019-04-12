@@ -93,7 +93,7 @@ If you need to log-transform use the function ``log2``:
 
 ```r
 expr.log <- log2(expr)
-hist(unlist(expr.log),30)
+hist(unlist(expr.log),100)
 ```
 
 
