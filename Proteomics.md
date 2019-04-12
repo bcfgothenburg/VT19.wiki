@@ -42,14 +42,6 @@ The  ``tail`` command will show you the last lines of your variables:
 tail(myData)
 ```
 	
-Check the data with:
-
-
-```r
-head(myData)
-tail(myData)
-```
-	
 Now let's select data columns that have the protein expression:
 
 
