@@ -2,7 +2,7 @@ Here we continue with the same dataset as in the previous part. Above we
 compared the two types of supplements. Here we will instead compare the
 different doses.
 
-1. Make a boxplot of the variable `len` in the dataframe `my\_data`, use the variable `dose` as grouping variable.
+1. Make a boxplot of the variable `len` in the dataframe `my_data`, use the variable `dose` as grouping variable.
 
 2. Check if the assumptions for making an ANOVA is satisfied. If the assumptions are satisfied, make a one-way anova with `dose` as independent variable. 
 
