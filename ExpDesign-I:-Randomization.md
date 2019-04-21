@@ -12,5 +12,5 @@ Make a design matrix that randomly assigns subjects to groups and instrument to 
 
 
 ***
-### Next: [ANOVA](https://github.com/bcfgothenburg/VT19/wiki/ExpDesign-II:-ANOVA) 
+### Next: [Transformation](https://github.com/bcfgothenburg/VT19/wiki/ExpDesign-II:-Transformation) 
 ### Home: [R programming fundamentals](https://github.com/bcfgothenburg/VT19/wiki/R-programming-fundamentals) 
