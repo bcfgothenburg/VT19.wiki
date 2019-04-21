@@ -1,3 +1,5 @@
+## Randomization in study design 
+
 ### Two Sample t-test
 
 1. Consider an experiment where you want to compare 2 treatments, uning 20 subjects. How would you randomize subjects to treatment using R
