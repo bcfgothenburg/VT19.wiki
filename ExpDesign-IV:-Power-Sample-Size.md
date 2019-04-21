@@ -25,3 +25,6 @@ Use the formula from the slide handouts to calculate the effect size `f`. Use th
 9. Why do you think the power is so large when the R2 value is so low?
 
 
+***
+### Prev: [Multiple Testing](https://github.com/bcfgothenburg/VT19/wiki/ExpDesign-III:-MultTest)  
+### Home: [R programming fundamentals](https://github.com/bcfgothenburg/VT19/wiki/R-programming-fundamentals) 
