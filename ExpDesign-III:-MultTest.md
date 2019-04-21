@@ -22,3 +22,6 @@ class(golub)
 
 5. Try out a few of the different adjustment methods, at least `fdr` and `bonferroni`. Compare the results.
 
+***
+### Next: [Power and Sample Size](https://github.com/bcfgothenburg/VT19/wiki/ExpDesign-IV:-Power-Sample-Size) 
+### Home: [R programming fundamentals](https://github.com/bcfgothenburg/VT19/wiki/R-programming-fundamentals) 
