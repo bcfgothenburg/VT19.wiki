@@ -24,3 +24,6 @@ dim(dat)
 
 2. Investigate the distribution of protein expression in this dataset using e.g. histograms, box plots and density plots. Do you need to transform the data?
 
+***
+### Next: [Multiple Testing](https://github.com/bcfgothenburg/VT19/wiki/ExpDesign-III:-MultTest)  
+### Home: [R programming fundamentals](https://github.com/bcfgothenburg/VT19/wiki/R-programming-fundamentals) 
