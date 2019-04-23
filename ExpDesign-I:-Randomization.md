@@ -15,9 +15,9 @@ Make a design matrix that randomly assigns subjects to groups and instrument to 
 ## Randomization tests
 
 4. Consider the dataset `ToothGrowth` from last week. Then we made a t-test comparing the two supplements.
-    a. First create a new data.frame called `X2` containing the columns `len` and `supp`
-    b. write a for-loop (e.g. length 1000) that in each step of the loop shuffles the supplement values and calculates a t-test in each round. Store the randomized t-statistic values in a vector and calculate the randomization p-value.
-    c. compare the randomization p-value to the asymptotic t-test p-value.
+    1. First create a new data.frame called `X2` containing the columns `len` and `supp`
+    2. write a for-loop (e.g. length 1000) that in each step of the loop shuffles the supplement values and calculates a t-test in each round. Store the randomized t-statistic values in a vector and calculate the randomization p-value.
+    3. compare the randomization p-value to the asymptotic t-test p-value.
     
 
 ***
