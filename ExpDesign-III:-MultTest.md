@@ -14,7 +14,7 @@ class(golub)
 
 **Sample groups**
 
-3. Treated and  controls are defined with the vector `golum.cl`. Use this to perform a suitable test comparing the gene expression of the two groups for each gene. Hint: here you can use either a for loop or the apply function.
+3. Treated and  controls are defined with the vector `golub.cl`. Use this to perform a suitable test comparing the gene expression of the two groups for each gene. Hint: here you can use either a for loop or the apply function.
 
 4. How many proteins have a p-value below 0.05?
 
