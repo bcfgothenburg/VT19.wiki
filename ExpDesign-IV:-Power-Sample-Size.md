@@ -1,6 +1,6 @@
 In this part we will revisit the datasets from last weeks exercises.
 
-1. For the dataset `ToothGrowth`, we have two supplements. Use the data to calculate Cohen's d (`cogen.d`) and sample sizes to calculate the power. What is the power at this sample size?
+1. For the dataset `ToothGrowth`, we have two supplements. Install and load the R package `effsize`. Use the data to calculate Cohen's d (`cogen.d`) and sample sizes to calculate the power. What is the power at this sample size?
 
 
 2. If we assume the same effect size and significance level are the same, how large samples are needed to obtain 80 % power?
