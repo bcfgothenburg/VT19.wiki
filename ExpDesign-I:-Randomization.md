@@ -3,8 +3,8 @@
 ### Two Sample t-test
 
 1. Consider an experiment where you want to compare 2 treatments, using 20 subjects. How would you randomize subjects to treatment using R
-    a. if it is required to have equal numbers in each group? (use the function `sample`)
-    b. if each subject is randomly assigned to one of the treatments?
+    1. if it is required to have equal numbers in each group? (use the function `sample`)
+    2. if each subject is randomly assigned to one of the treatments?
 2. How would you randomize the order that measurements are recorded?
 
 ### Two-way anova
