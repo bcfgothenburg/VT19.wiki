@@ -15,7 +15,7 @@ head(midwest)
 
 ### If you have time
 
-For this part we will use a Proteomics dataset that we download an import to R with
+For this part we will use a Proteomics dataset that we download and import to R with
 
 ```r
 dat <- read.csv("http://www.biostat.jhsph.edu/~kkammers/software/CVproteomics/TMT_experiment.csv") 
