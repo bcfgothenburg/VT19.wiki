@@ -13,7 +13,7 @@ Use the formula from the slide handouts to calculate the effect size `f`. Use th
 
 5. Chisqure test: for this test we used the dataset `survey` in the package `MASS`. We did a Chisquare test testing for association between the variables `Exer` and `Sex`. To calculate the effect size for this test you first need to have the cell proportions instead of counts. How would you do that?
 
-6. Next, calculate the effect size using the function `ESw2()`, and use this value as input for calculating the power for the chisquare test. 
+6. Next, calculate the effect size using the function `ES.w2()`, and use this value as input for calculating the power for the chisquare test. 
 
 7. How many samples would you need for a 80 % power?
 
