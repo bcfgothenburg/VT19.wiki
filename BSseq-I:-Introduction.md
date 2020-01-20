@@ -1,4 +1,4 @@
-_Course: VT18 Bioinformatics in Genomics (SC00027)_
+_Course: VT19 Bioinformatics in Genomics (SC00027)_
 <hr>
 
 **The purpose of these exercises is to introduce you to the processing of bisulfite data. you will assess the quality of the data and perform downstream analysis such as differential methylation (DMRs).**
