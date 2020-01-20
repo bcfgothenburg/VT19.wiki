@@ -1,4 +1,4 @@
-_Course: VT18 Bioinformatics in Genomics (SC00027)_
+_Course: VT19 Bioinformatics in Genomics (SC00027)_
 <hr>
 
 ## Data import in QIIME
