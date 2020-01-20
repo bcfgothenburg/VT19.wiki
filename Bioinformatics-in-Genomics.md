@@ -1,4 +1,4 @@
-### Course: VT18 Bioinformatics in Genomics (SC00027)
+### Course: VT19 Bioinformatics in Genomics (SC00027)
 <hr>
 
 Some exercises for the course:
